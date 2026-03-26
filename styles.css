@@ -1,0 +1,12 @@
+/* 仅保留必要覆盖：让本地页面更贴近线上布局 */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.about-item h4 {
+  margin-bottom: 0;
+}
